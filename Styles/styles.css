@@ -1,0 +1,21 @@
+body{
+    background-color: lightgrey ;
+}
+.bvh{
+    color: red; /*set text to red*/   
+}
+.mel{
+    color: blue;
+}
+p{
+    text-align: center;
+    background-color: tomato;
+
+}
+h1{
+    background-color: blue;
+    text-decoration: underline ;
+    text-transform: capitalize;
+text-align:center;
+}
+
